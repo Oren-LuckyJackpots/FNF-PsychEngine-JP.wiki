@@ -39,15 +39,15 @@ OPTIONAL: `tag` - 一時停止、再開、時間の変更、ボリュームの�
 * `tag` - サウンドタグ、BGMの音量を取得したい場合は空欄にする。
 ## setSoundVolume(tag:String, value:Float) * `tag` - サウンドタグ。
 * `tag` - 代わりにBGMの音量を変更したい場合は、このフィールドは空にしておく。
-* value` - 0から1まで。
+* `value` - 0から1まで。
 ## getSoundTime(tag:String)
 現在のサウンドの位置をミリ秒単位で取得する。
 
-tag` - サウンドタグ
+* `tag` - サウンドタグ
 ## setSoundTime(tag:String, value:Float) - 現在のサウンドの位置をミリ秒単位で設定する。
 現在のサウンドの位置をミリ秒単位で設定する。
 
-タグ `tag` - サウンドタグ
-value` - 新しい位置
+* `tag` - サウンドタグ
+* `value` - 新しい位置
 
 注: 値 5000 = 5 秒
