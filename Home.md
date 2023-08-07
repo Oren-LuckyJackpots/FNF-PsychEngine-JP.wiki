@@ -29,7 +29,7 @@ A: こちらをお読みください。
 
 ## **Q: ソースコードを使わないCreditsを作成したい**
 
-A: `credits.txt`を作成し、`mods/data/`または`mods/data`もしくは`mods/[MODフォルダ]/data`フォルダに置いてください。
+A: `credits.txt`を作成し、`mods/data`もしくは`mods/[MODフォルダ]/data`フォルダに置いてください。
 
 順番は以下に揃えて下さい。
 
