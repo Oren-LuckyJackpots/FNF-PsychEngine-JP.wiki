@@ -1,4 +1,4 @@
-## startDialogue(dialogFile:String, song:String = null)
+## startDialogue(dialogueFile:String, song:String = null)
 `mods/data/[曲名]/`内のファイルを読み込んでダイアログを開始します。
 
 * `dialogueFile` - 読み込む.TXTファイルです。
