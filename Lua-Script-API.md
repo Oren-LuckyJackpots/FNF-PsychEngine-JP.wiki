@@ -34,7 +34,7 @@ DotZZのLua Script APIを使用してHeld_der_Zeit氏によって作成されま
 
 * [カスタムスプライトとオブジェクト](https://github.com/Shun-Yukkuri/FNF-PsychEngine-JP/wiki/Lua-Script-API:-カスタムスプライトとオブジェクト)
 
-* [プレキャッシュ機能](https://github.com/Shun-Yukkuri/FNF-PsychEngine-JP/wiki/Lua-Script-API:-プレキャッシュ機能)
+* [プレキャッシュ関数](https://github.com/Shun-Yukkuri/FNF-PsychEngine-JP/wiki/Lua-Script-API:-プレキャッシュ関数)
 # スクリプト例
 ### 重要
 
