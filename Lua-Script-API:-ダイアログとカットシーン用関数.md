@@ -12,7 +12,8 @@
 ## startVideo(videoFile:String)
 カットシーンを開始する
 
-## mods/videos/ の中にある必要があります。
+mods/videos/ の中にある必要があります。
+
 例: `mods/videos/ughCutscene.mp4` を再生したい場合、 `startVideo('ughCutscene')` を使う必要があります。
 
 ## startCountdown()
