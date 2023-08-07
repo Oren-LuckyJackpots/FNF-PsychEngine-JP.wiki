@@ -35,3 +35,25 @@ DotZZのLua Script APIを使用してHeld_der_Zeit氏によって作成されま
 * [カスタムスプライトとオブジェクト](https://github.com/Shun-Yukkuri/FNF-PsychEngine-JP/wiki/Lua-Script-API:-カスタムスプライトとオブジェクト)
 
 * [プレキャッシュ機能](https://github.com/Shun-Yukkuri/FNF-PsychEngine-JP/wiki/Lua-Script-API:-プレキャッシュ機能)
+# スクリプト例
+### 重要
+
+[全てのコールバックを説明したテンプレートスクリプト](https://github.com/ShadowMario/FNF-PsychEngine/blob/main/docs/TemplateScript.lua)
+
+上のドキュメントはソースコードの`example_mods/modTemplate.zip`にもあるよ
+### カットシーン例
+[カットシーン/ダイアログの例(Bopeebo(ストーリーモード)のカットシーンとダイアログが含まれてます)](https://drive.google.com/file/d/1o6B9Vq00a8Jo8-PtSqSo6_3PSbT5HhXg/view?usp=share_link)
+
+[ダイアログスクリプトのD&D(data/[曲フォルダ]/に入れてね)](https://drive.google.com/file/d/15SMMmz5xpNompGne6S7GgEjfqEOu48xx/view?usp=sharing)
+### ノートの種類とイベント
+[カスタムイベント例: 対戦相手のフェード](https://drive.google.com/file/d/1ysrKh-C7u9hb-uF2HUDs2fo8ch1QszPe/view?usp=sharing)
+
+[カスタムノートtxtファイルの例(custom_notetypes/Orange Note.txtとしてください)](https://pastebin.com/raw/Uh3gs2db)
+### ステージ
+[カスタムステージ例: ベースゲームのステージをLuaで再現](https://drive.google.com/file/d/1BRfDxMsImUYedF4wTRn0Y3HYU_hv7zrF/view?usp=share_link)
+### その他
+[Tween例: プレイヤーが自分のターンで大きくなる](https://pastebin.com/raw/qtNwJ3vu)
+
+[スプライトアニメーション例: 頭を叩くだけのDadの後ろにいるDadのクローン](https://pastebin.com/raw/QcB5zXYx)
+
+[setPropertyFromClassの使い方: ゲームオーバーの修正](https://pastebin.com/raw/0bGRzRzA)
